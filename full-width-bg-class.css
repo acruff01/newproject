@@ -1,0 +1,20 @@
+/* Full-width background class for custom body blocks */
+/* This ensures the bgcolor spans the entire container width */
+.full-width-bg {
+	width: 100% !important;
+	max-width: 600px;
+	min-width: 100% !important;
+	background-color: inherit;
+}
+
+.full-width-bg td {
+	width: 100% !important;
+}
+
+@media screen and (max-width: 600px) {
+	.full-width-bg {
+		width: 100% !important;
+		max-width: 600px;
+		min-width: 100% !important;
+	}
+}

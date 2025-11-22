@@ -1,0 +1,39 @@
+<!-- Universal Body Copy Block – bulletproof version with full-width background -->
+<table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0">
+  <!-- Top margin above the colored panel -->
+  <tr>
+    <td height="{replacement~margintop}" style="font-size:0; line-height:0;">&nbsp;</td>
+  </tr>
+  <!-- Colored panel -->
+  <tr>
+    <td align="center" width="100%" style="padding:0; width:100%;">
+      <!-- Inner panel table: bounded by 600px but allowed to be 100% on mobile -->
+      <table role="presentation"
+             class="full-width-bg"
+             width="600"
+             cellspacing="0"
+             cellpadding="0"
+             border="0"
+             bgcolor="{replacement~bgcolor}"
+             style="width:100% !important; max-width:600px; min-width:100% !important; background-color:{replacement~bgcolor};">
+        <tr>
+          <td width="100%"
+              bgcolor="{replacement~bgcolor}"
+              style="background-color:{replacement~bgcolor} !important;
+                     padding:{replacement~padtop}px {replacement~padright}px {replacement~padbottom}px {replacement~padleft}px;
+                     width:100% !important;">
+            <!-- RTE content; inherits font family/size/color from .story -->
+            <div class="rteCell"
+                 style="line-height:{replacement~lineheight}; mso-line-height-rule:exactly; display:block; width:100%;">
+              {replacement~rtecontent}
+            </div>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+  <!-- Bottom margin below the colored panel -->
+  <tr>
+    <td height="{replacement~marginbottom}" style="font-size:0; line-height:0;">&nbsp;</td>
+  </tr>
+</table>
